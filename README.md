@@ -45,6 +45,7 @@ La solución definitiva sería firmar el ejecutable con un certificado de firma 
 | Dispositivo | Conexión | Driver |
 |---|---|---|
 | Fantech KANATA WIRELESS WG9RD | dongle 2.4GHz / cable USB | `devices/fantech_wg9rd.py` |
+| Ajazz AK820 Pro | dongle 2.4GHz (Sonix 0C45:FEFA) | `devices/ajazz_ak820pro.py` |
 
 ## Agregar un dispositivo
 
